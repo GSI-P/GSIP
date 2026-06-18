@@ -1,0 +1,7 @@
+DarkNESS CubeSat Ceramic MCM PCB
+
+Design and development of the ceramic Multi-Chip Module (MCM) for the DarkNESS CubeSat mission. The custom ceramic PCB integrates four 1.35 Mpix Skipper-CCDs, providing the mechanical, electrical, and thermal interfaces required for low-noise operation in the space environment.
+
+The work included schematic capture, multilayer ceramic PCB layout, high-density signal routing, detector packaging, and integration with the readout electronics. Special attention was devoted to minimizing electronic noise, ensuring thermal stability, and achieving the reliability required for space-qualified instrumentation.
+
+The resulting MCM constitutes the core detector assembly of the DarkNESS payload, enabling sub-electron noise performance for space-based dark matter and X-ray observations.

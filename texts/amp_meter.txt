@@ -1,0 +1,3 @@
+Digital ameter for Ultra-Low Current Measurements
+
+Design and implementation of a digital electrometer based on an ESP32 microcontroller and an ADS1115 analog-to-digital converter for measuring voltage and ultra-low currents. The instrument incorporates analog signal conditioning, digital signal processing with oversampling and averaging techniques to enhance effective resolution, a local OLED display interface, and serial communication capabilities. It was developed as a support instrument for the characterization of Skipper CCD sensors and the measurement of picoampere-level currents through transimpedance amplification. Experimental characterization demonstrated an effective resolution exceeding 18 bits and good agreement with commercial reference instruments.

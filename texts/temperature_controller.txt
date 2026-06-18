@@ -1,0 +1,3 @@
+PID Temperature Controller
+
+This undergraduate project involved the design and implementation of a temperature controller based on a digital PID algorithm. The system was developed using an ESP32 microcontroller and commercial off-the-shelf components, providing temperature measurement with PT100 sensors, heater control, data logging, and serial communication. The controller was tested in laboratory conditions and applied to the temperature regulation of CCD detector systems used in low-noise scientific instrumentation.

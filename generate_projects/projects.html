@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>Projects - GSIP</title>
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.project-card {
+
+    display:flex;
+    gap:40px;
+    align-items:center;
+
+    margin-bottom:80px;
+}
+
+.project-card:nth-child(even) {
+
+    flex-direction:row-reverse;
+}
+
+.project-images {
+
+    flex:1;
+}
+
+.project-main-image {
+
+    width:100%;
+    border-radius:12px;
+}
+
+.project-thumbnails {
+
+    display:flex;
+    gap:10px;
+
+    margin-top:10px;
+}
+
+.project-thumbnails img {
+
+    width:90px;
+    height:70px;
+
+    object-fit:cover;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+.project-info {
+
+    flex:1;
+}
+
+.project-info h2 {
+
+    margin-bottom:15px;
+}
+
+.project-info p {
+
+    line-height:1.7;
+}
+
+#lightbox {
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.9);
+
+    z-index:1000;
+
+    justify-content:center;
+    align-items:center;
+}
+
+#lightbox img {
+
+    max-width:90%;
+    max-height:90%;
+
+    border-radius:12px;
+}
+
+@media (max-width:900px) {
+
+    .project-card {
+
+        flex-direction:column !important;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+    <a href="index.html#research">Research</a>
+    <a href="index.html#people">People</a>
+    <a href="publications.html">Publications</a>
+    <a href="theses_projects.html">Theses & Projects</a>
+    <a href="projects.html">Projects</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="index.html#contact">Contact</a>
+</nav>
+
+</header>
+
+<section id="publications">
+
+<h1>Projects</h1>
+
+<p>
+Selected instrumentation and engineering projects
+developed within GSIP.
+</p>
+
+
+<div class="project-card">
+
+    <div class="project-images">
+
+        <img class="project-main-image"
+             src="images/projects/amp_meter/amp_a_meter_interior.png">
+
+        <div class="project-thumbnails">
+<img src="images/projects/amp_meter/amp_meter_interior2.png">
+<img src="images/projects/amp_meter/amp_meter_interior3.png">
+<img src="images/projects/amp_meter/amp_meter_interior4.png">
+<img src="images/projects/amp_meter/amp_meter_interior5.png">
+
+        </div>
+
+    </div>
+
+    <div class="project-info">
+
+        <h2>Digital ameter for Ultra-Low Current Measurements</h2>
+
+        <p>
+        Design and implementation of a digital electrometer based on an ESP32 microcontroller and an ADS1115 analog-to-digital converter for measuring voltage and ultra-low currents. The instrument incorporates analog signal conditioning, digital signal processing with oversampling and averaging techniques to enhance effective resolution, a local OLED display interface, and serial communication capabilities. It was developed as a support instrument for the characterization of Skipper CCD sensors and the measurement of picoampere-level currents through transimpedance amplification. Experimental characterization demonstrated an effective resolution exceeding 18 bits and good agreement with commercial reference instruments.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <div class="project-images">
+
+        <img class="project-main-image"
+             src="images/projects/fp_darkness/FP_a_darkness.jpeg">
+
+        <div class="project-thumbnails">
+<img src="images/projects/fp_darkness/FP_b_darkness.jpeg">
+<img src="images/projects/fp_darkness/FP_c_darkness.jpeg">
+
+        </div>
+
+    </div>
+
+    <div class="project-info">
+
+        <h2>DarkNESS CubeSat Ceramic MCM PCB</h2>
+
+        <p>
+        Design and development of the ceramic Multi-Chip Module (MCM) for the DarkNESS CubeSat mission. The custom ceramic PCB integrates four 1.35 Mpix Skipper-CCDs, providing the mechanical, electrical, and thermal interfaces required for low-noise operation in the space environment.
+The work included schematic capture, multilayer ceramic PCB layout, high-density signal routing, detector packaging, and integration with the readout electronics. Special attention was devoted to minimizing electronic noise, ensuring thermal stability, and achieving the reliability required for space-qualified instrumentation.
+The resulting MCM constitutes the core detector assembly of the DarkNESS payload, enabling sub-electron noise performance for space-based dark matter and X-ray observations.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <div class="project-images">
+
+        <img class="project-main-image"
+             src="images/projects/lux_meter/Lux_a_setup.png">
+
+        <div class="project-thumbnails">
+<img src="images/projects/lux_meter/Lux_controller.png">
+<img src="images/projects/lux_meter/Lux_display.png">
+<img src="images/projects/lux_meter/Lux_interior.png">
+
+        </div>
+
+    </div>
+
+    <div class="project-info">
+
+        <h2>LED Light Intensity Control System for Image Sensor Testing</h2>
+
+        <p>
+        Development of a precision LED illumination controller designed for the characterization and operation of Skipper CCD image sensors. The system is based on an ESP32 microcontroller and regulates LED intensity through a voltage-controlled current source. It incorporates real-time light measurements, automatic calibration, open-loop and PID-based control modes, a local user interface, USB communication with a PC, and external trigger synchronization. Experimental results demonstrated stable, accurate, and reproducible light regulation, making the system suitable for scientific instrumentation and low-signal detection applications.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <div class="project-images">
+
+        <img class="project-main-image"
+             src="images/projects/temperature_controller/a_TC_front.png">
+
+        <div class="project-thumbnails">
+<img src="images/projects/temperature_controller/TC_back.png">
+<img src="images/projects/temperature_controller/TC_interior.png">
+
+        </div>
+
+    </div>
+
+    <div class="project-info">
+
+        <h2>PID Temperature Controller</h2>
+
+        <p>
+        This undergraduate project involved the design and implementation of a temperature controller based on a digital PID algorithm. The system was developed using an ESP32 microcontroller and commercial off-the-shelf components, providing temperature measurement with PT100 sensors, heater control, data logging, and serial communication. The controller was tested in laboratory conditions and applied to the temperature regulation of CCD detector systems used in low-noise scientific instrumentation.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<div id="lightbox">
+    <img id="lightbox-img" src="">
+</div>
+
+<script>
+
+document.querySelectorAll("img").forEach(img => {
+
+    img.addEventListener("click", () => {
+
+        const lb =
+            document.getElementById("lightbox");
+
+        const lbimg =
+            document.getElementById("lightbox-img");
+
+        lbimg.src = img.src;
+
+        lb.style.display = "flex";
+    });
+
+});
+
+document.getElementById("lightbox")
+    .addEventListener("click", () => {
+
+        document.getElementById("lightbox")
+            .style.display = "none";
+});
+
+</script>
+
+<footer>
+
+GSIP — Group of Sensors,
+Instrumentation and Processing
+
+</footer>
+
+</body>
+</html>
