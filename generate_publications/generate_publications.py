@@ -26,7 +26,8 @@ from collections import defaultdict
 BIB_FILE = "gsip_library.bib"
 
 PUBLICATION_TYPES = [
-    "Journal Article"
+    "Journal Article",
+    "Conference Proceedings"
 ]
 
 THESIS_PROJECT_TYPES = [
@@ -34,7 +35,8 @@ THESIS_PROJECT_TYPES = [
     "Master's Thesis",
     "Undergraduate Projects",
     "Posters",
-    "Technical Reports"
+    "Technical Reports",
+    "Conference Presentations"
 ]
 
 
