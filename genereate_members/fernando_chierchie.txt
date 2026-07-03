@@ -1,0 +1,24 @@
+name: Fernando Chierchie
+position: Independent Researcher
+institution: CONICET / Universidad Nacional del Sur
+department: Instituto de Investigaciones en Ingeniería Eléctrica "Alfredo Desages" (IIIE)
+group: GSIP
+email:
+orcid:
+website:
+scholar:
+github:
+photo: auto
+
+research:
+Low-noise electronics, digital signal processing, Skipper CCDs, scientific instrumentation, precision current metrology.
+
+bio:
+Fernando Chierchie is an Independent Researcher at CONICET and Universidad Nacional del Sur (UNS), where he works at the Instituto de Investigaciones en Ingeniería Eléctrica "Alfredo Desages" (IIIE). His research focuses on low-noise electronic systems, digital signal processing, mixed-signal instrumentation, and the development of Skipper CCD-based detectors for scientific applications, including precision current metrology.
+
+interests:
+- Skipper CCDs
+- Low-noise electronics
+- Scientific instrumentation
+- Digital signal processing
+- Precision current metrology

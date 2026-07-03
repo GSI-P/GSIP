@@ -1,0 +1,24 @@
+name: Blas Junior Irigoyen Gimenez
+position: Ph.D. Fellow
+institution: CONICET / Universidad Nacional del Sur
+department: Instituto de Investigaciones en Ingeniería Eléctrica "Alfredo Desages" (IIIE)
+group: GSIP
+email:
+orcid:
+website:
+scholar:
+github:
+photo: auto
+
+research:
+Research and development of silicon detector technologies for imaging sensors, astronomical instrumentation, and ultra-sensitive particle detectors for particle physics experiments. Development of readout systems for Skipper CCDs featuring multiple non-destructive readout amplifiers, sub-electron noise, and high-speed operation. Optical characterization of back-illuminated CCDs for astronomical instrumentation, cryogenic packaging, post-processing techniques to improve quantum efficiency, and photon collection.
+
+bio:
+Blas Junior Irigoyen Gimenez is a Ph.D. Fellow at CONICET and Universidad Nacional del Sur (UNS), working at the Instituto de Investigaciones en Ingeniería Eléctrica "Alfredo Desages" (IIIE). His research focuses on the development of silicon detector technologies, low-noise Skipper CCD readout systems, and the characterization and optimization of scientific image sensors for astronomy and particle physics.
+
+interests:
+- Skipper CCDs
+- Silicon detectors
+- Scientific instrumentation
+- Astronomical instrumentation
+- Cryogenic packaging
